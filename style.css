@@ -1,0 +1,60 @@
+* {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: rgb(0, 68, 0);
+}
+
+header {
+    display: flex;
+    justify-content: center;
+
+}
+
+h1 {
+    background-color:rgb(23, 105, 23);
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+    width: max-content;
+    border: solid #fff;
+    border-radius: 5px;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    flex-flow: wrap column;
+    margin-top: 50px;
+    background-color:rgb(23, 105, 23) ;
+    width: 500px;
+    border: solid #fff;
+    border-radius: 5px;
+    font-size: larger;
+    justify-self: center;
+    padding: 30px;
+}
+input{
+    background-color: #fff;
+    border-radius: 5px;
+    
+   
+}
+label{
+    color: #fff;
+    background-color: rgb(23, 105, 23);
+    width: max-content;
+    padding: 10px;
+    align-self: center;
+}
+button{
+    width: max-content;
+    align-self: center;
+    border: 0cqmin;
+    border-radius: 5px;
+    font-size: large;
+    color: #fff;
+}
+p{
+    background-color: rgb(23, 105, 23);
+    align-self: center;
+    color: #fff;
+}
