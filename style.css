@@ -31,6 +31,7 @@ main {
     font-size: larger;
     justify-self: center;
     padding: 30px;
+    width: max-content;
 }
 input{
     background-color: #fff;
